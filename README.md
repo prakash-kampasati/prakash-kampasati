@@ -154,14 +154,16 @@ I look forward to contributing to meaningful projects, collaborating with techni
 
 ---
 
-### 🤝 Connect With Me
+## 🤝 Connect With Me
 
 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/prakashkampasati/)
 
 💻 **GitHub:** [Explore my repositories](https://github.com/prakash-kampasati)
 
-📧 ***Email:** [Contact me](mailto:prakashkampasati@gmail.com)
----
-⭐ Thanks for visiting my profile!
+📧 **Email:** [Contact me](mailto:prakashkampasati@gmail.com)
 
-I'm continuously learning, building projects, and working towards becoming a skilled AI/ML professional.
+---
+
+⭐ **Thanks for visiting my profile!**
+
+*Building knowledge • Developing projects • Growing through technology*
