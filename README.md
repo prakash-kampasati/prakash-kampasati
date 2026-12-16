@@ -161,19 +161,7 @@ I look forward to contributing to meaningful projects, collaborating with techni
 💻 **GitHub:** [Explore my repositories](https://github.com/prakash-kampasati)
 
 📧 **Email:** [Contact me](mailto:prakashkampasati@gmail.com)
-
 ---
-
-⭐ **Thank you for visiting my GitHub profile!**
-
-*Building knowledge • Developing projects • Growing through technology*
-
-💻 **GitHub:** [Explore my repositories](https://github.com/prakash-kampasati)
-
-📧 **Email:** [Mail Me](prakashkampasati@gmail.com)
-
----
-
 ⭐ Thanks for visiting my profile!
 
 I'm continuously learning, building projects, and working towards becoming a skilled AI/ML professional.
