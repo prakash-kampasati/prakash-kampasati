@@ -160,7 +160,7 @@ I look forward to contributing to meaningful projects, collaborating with techni
 
 💻 **GitHub:** [Explore my repositories](https://github.com/prakash-kampasati)
 
-📧 **Email:** [Contact me](mailto:prakashkampasati@gmail.com)
+📧 ***Email:** [Contact me](mailto:prakashkampasati@gmail.com)
 ---
 ⭐ Thanks for visiting my profile!
 
