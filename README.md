@@ -1,12 +1,10 @@
-&#x20;\<div align="center">
-&#x20; \<img src="profile-banner.png" width="100%" alt="Prakash Kampasati - AI/ML Developer Banner"/>
-\</div>
+![Prakash Kampasati - AI/ML Developer Banner](./profile-banner.png)
 
 # Hi, I'm Prakash Kampasati 👋
 
 ### AI/ML Graduate | Aspiring AI Engineer | Generative AI & Data Analytics Enthusiast
 
-🎓 B.Tech in Computer Science and Engineering – Artificial Intelligence & Machine Learning
+🎓 B.Tech in Computer Science and Engineering – Artificial Intelligence and Machine Learning
 
 I'm a Computer Science graduate passionate about Artificial Intelligence, Machine Learning, Generative AI, and Data Analytics. I enjoy building practical applications, exploring emerging technologies, and using programming and analytical skills to solve real-world problems.
 
@@ -18,30 +16,26 @@ My interests span Machine Learning, Deep Learning, Natural Language Processing, 
 
 ### 💻 Technologies & Tools
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### 💻 Programming & Data Analysis
-
-- Python
-- SQL
+### Programming & Data Analysis
+- Python and SQL
 - Pandas and NumPy
 - Exploratory Data Analysis (EDA)
 - Data Cleaning and Preprocessing
 - Data Visualization
+- Statistical Analysis
 
-### 🤖 Machine Learning & Deep Learning
-
+### Machine Learning & Deep Learning
 - Supervised and Unsupervised Learning
 - Scikit-learn
 - Model Evaluation and Hyperparameter Tuning
@@ -49,8 +43,7 @@ My interests span Machine Learning, Deep Learning, Natural Language Processing, 
 - Natural Language Processing (NLP)
 - Computer Vision
 
-### 🧠 Generative AI & Large Language Models
-
+### Generative AI & Large Language Models
 - Generative AI Fundamentals
 - Large Language Models (LLMs)
 - Transformer Architecture
@@ -60,18 +53,15 @@ My interests span Machine Learning, Deep Learning, Natural Language Processing, 
 - Vector Databases and Semantic Search
 - AI Hallucinations and Guardrails
 
-### 📊 Data Analytics & Business Intelligence
-
-- SQL for Data Analysis
+### Data Analytics & Business Intelligence
 - Microsoft Power BI
 - Power Query
 - DAX
 - Data Cleaning and Transformation
-- Statistical Analysis
+- SQL for Data Analysis
 - Dashboard Development
 
-### 🚀 Development Tools & Frameworks
-
+### Development Tools & Frameworks
 - Git and GitHub
 - Visual Studio Code
 - Google Colab
@@ -91,10 +81,9 @@ My interests span Machine Learning, Deep Learning, Natural Language Processing, 
 
 A full-stack application integrating speech recognition, language detection, translation, and speech synthesis into a unified platform.
 
-**Technologies:** Python, FastAPI, React, Vite, Tailwind CSS, Faster-Whisper, ONNX, Google Gemini, Edge TTS, TiDB Cloud.
+**Technologies:** Python, FastAPI, React, Vite, Tailwind CSS, Faster-Whisper, Google Gemini, Edge TTS, TiDB Cloud.
 
 **Key Features:**
-
 - Speech recognition in English, Telugu, Hindi, Kannada, and Tamil.
 - Automatic spoken-language detection.
 - AI-powered multilingual translation.
@@ -115,7 +104,6 @@ An interactive movie recommendation application designed to help users discover 
 **Technologies:** Python, Pandas, Machine Learning, Streamlit, TMDB API.
 
 **Key Features:**
-
 - Interactive movie recommendation interface.
 - Movie discovery functionality.
 - Movie information integration.
@@ -127,12 +115,11 @@ An interactive movie recommendation application designed to help users discover 
 
 ### 3. Audio-to-Sign and Sign-to-Audio Conversational System
 
-An academic project exploring accessible communication through audio-to-sign and sign-to-audio interaction.
+An accessibility-focused project exploring communication through audio-to-sign and sign-to-audio interaction.
 
 **Technologies:** Python, Speech Recognition, NLP, OpenCV, MediaPipe, Text-to-Speech.
 
 **Key Features:**
-
 - Audio-to-text processing for sign representation.
 - Gesture recognition using computer vision.
 - Speech generation from recognized gestures.
@@ -144,24 +131,23 @@ An academic project exploring accessible communication through audio-to-sign and
 
 **Interactive Business Intelligence Dashboard using Microsoft Power BI**
 
-An interactive Power BI project developed to analyze credit card transactions, customer demographics, revenue performance, and spending behavior. The project transforms raw datasets into meaningful business insights through two analytical dashboards.
+An interactive Power BI project developed to analyze credit card transactions, customer demographics, revenue performance, and spending behavior.
 
 **Technologies:** Microsoft Power BI, Power Query, DAX, Data Modeling, Data Visualization, CSV.
 
 **Key Performance Indicators:**
-
 - Total Revenue: $10.79M
 - Total Transactions: 656K
 - Transaction Amount: $44.52M
 - Interest Earned: $7.84M
 - Total Customers: 10.1K
 - Average Customer Age: 46.3 Years
+- Average Income: $56.98K
 
 **Key Features:**
-
 - Transaction and revenue performance analysis.
 - Customer demographic and income segmentation.
-- Spending pattern analysis across expenditure categories.
+- Spending pattern analysis.
 - Card category and payment method comparisons.
 - Monthly and quarterly transaction analysis.
 - Customer occupation and education-based insights.
@@ -187,7 +173,7 @@ An interactive Power BI project developed to analyze credit card transactions, c
 
 **Bachelor of Technology (B.Tech)**
 
-Computer Science and Engineering
+Computer Science and Engineering  
 Specialization: Artificial Intelligence and Machine Learning
 
 **CGPA: 8.0 / 10**
@@ -199,7 +185,6 @@ Specialization: Artificial Intelligence and Machine Learning
 Seeking entry-level opportunities where I can apply my knowledge of Artificial Intelligence, Machine Learning, Generative AI, Python, and Data Analytics to develop practical solutions and contribute to innovative projects.
 
 **Interested Roles:**
-
 - AI/ML Engineer
 - Junior AI Engineer
 - Generative AI Developer
@@ -213,11 +198,13 @@ I look forward to contributing to meaningful projects, collaborating with techni
 
 ## 📊 GitHub Statistics
 
-\<div align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=prakash-kampasati&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=prakash-kampasati\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=prakash-kampasati&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=prakash-kampasati\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</div>
+![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=prakash-kampasati&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prakash-kampasati&layout=compact&theme=tokyonight&hide_border=true)
 
 ## 🔥 Contribution Streak
 
-\<div align="center">   \<img src="[https://streak-stats.demolab.com?user=prakash-kampasati&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=prakash-kampasati\&theme=tokyonight\&hide_border=true)" width="70%"/> \</div>
+![Contribution Streak](https://streak-stats.demolab.com?user=prakash-kampasati&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -227,7 +214,7 @@ I look forward to contributing to meaningful projects, collaborating with techni
 
 💻 [GitHub](https://github.com/prakash-kampasati)
 
-📧 [Email](mailto\:prakashkampasati@gmail.com)
+📧 [Email](mailto:prakashkampasati@gmail.com)
 
 ---
 
