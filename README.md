@@ -1,6 +1,7 @@
-<div align="center">
-  <img src="profile-banner.png" width="100%" alt="Prakash Kampasati - AI/ML Developer Banner"/>
-</div>
+&#x20;\<div align="center">
+&#x20; \<img src="profile-banner.png" width="100%" alt="Prakash Kampasati - AI/ML Developer Banner"/>
+\</div>
+
 # Hi, I'm Prakash Kampasati 👋
 
 ### AI/ML Graduate | Aspiring AI Engineer | Generative AI & Data Analytics Enthusiast
@@ -15,6 +16,21 @@ My interests span Machine Learning, Deep Learning, Natural Language Processing, 
 
 ## 🛠️ Technical Skills
 
+### 💻 Technologies & Tools
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</p>
+
 ### 💻 Programming & Data Analysis
 
 - Python
@@ -23,14 +39,6 @@ My interests span Machine Learning, Deep Learning, Natural Language Processing, 
 - Exploratory Data Analysis (EDA)
 - Data Cleaning and Preprocessing
 - Data Visualization
-
-### 💻 Technologies & Tools
-
-### 💻 Technologies & Tools
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</p>
-
-
 
 ### 🤖 Machine Learning & Deep Learning
 
@@ -202,23 +210,22 @@ Seeking entry-level opportunities where I can apply my knowledge of Artificial I
 I look forward to contributing to meaningful projects, collaborating with technical teams, and continuously growing through practical industry experience.
 
 ---
+
 ## 📊 GitHub Statistics
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prakash-kampasati&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prakash-kampasati&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</div>
+\<div align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=prakash-kampasati&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=prakash-kampasati\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=prakash-kampasati&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=prakash-kampasati\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</div>
 
 ## 🔥 Contribution Streak
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=prakash-kampasati&theme=tokyonight&hide_border=true" width="70%"/>
-</div>
+\<div align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=prakash-kampasati&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=prakash-kampasati\&theme=tokyonight\&hide_border=true)" width="70%"/>
+\</div>
+
 ---
+
 ## 🤝 Connect With Me
 
 💼 [LinkedIn](https://www.linkedin.com/in/prakashkampasati/)
-
 
 💻 [GitHub](https://github.com/prakash-kampasati)
 
