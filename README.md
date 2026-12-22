@@ -194,10 +194,23 @@ Seeking entry-level opportunities where I can apply my knowledge of Artificial I
 I look forward to contributing to meaningful projects, collaborating with technical teams, and continuously growing through practical industry experience.
 
 ---
+## 📊 GitHub Statistics
 
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=prakash-kampasati&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prakash-kampasati&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</div>
+
+## 🔥 Contribution Streak
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=prakash-kampasati&theme=tokyonight&hide_border=true" width="70%"/>
+</div>
+---
 ## 🤝 Connect With Me
 
 💼 [LinkedIn](https://www.linkedin.com/in/prakashkampasati/)
+
 
 💻 [GitHub](https://github.com/prakash-kampasati)
 
