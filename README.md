@@ -2,17 +2,18 @@
 
 ### AI/ML Graduate | Aspiring AI Engineer | Generative AI & Data Analytics Enthusiast
 
-🎓 **B.Tech in Computer Science and Engineering – Artificial Intelligence & Machine Learning**
+🎓 B.Tech in Computer Science and Engineering – Artificial Intelligence & Machine Learning
 
-I'm a Computer Science graduate passionate about Artificial Intelligence, Machine Learning, Generative AI, and Data Analytics. I enjoy developing practical applications, exploring emerging technologies, and applying programming and analytical skills to solve real-world problems.
+I'm a Computer Science graduate passionate about Artificial Intelligence, Machine Learning, Generative AI, and Data Analytics. I enjoy building practical applications, exploring emerging technologies, and using programming and analytical skills to solve real-world problems.
 
-My technical interests include Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, Large Language Models, and AI-powered application development.
+My interests span Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, Large Language Models, Business Intelligence, and AI-powered application development.
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### 💻 Programming & Data Analysis
+
 - Python
 - SQL
 - Pandas and NumPy
@@ -21,6 +22,7 @@ My technical interests include Machine Learning, Deep Learning, Natural Language
 - Data Visualization
 
 ### 🤖 Machine Learning & Deep Learning
+
 - Supervised and Unsupervised Learning
 - Scikit-learn
 - Model Evaluation and Hyperparameter Tuning
@@ -29,6 +31,7 @@ My technical interests include Machine Learning, Deep Learning, Natural Language
 - Computer Vision
 
 ### 🧠 Generative AI & Large Language Models
+
 - Generative AI Fundamentals
 - Large Language Models (LLMs)
 - Transformer Architecture
@@ -38,14 +41,18 @@ My technical interests include Machine Learning, Deep Learning, Natural Language
 - Vector Databases and Semantic Search
 - AI Hallucinations and Guardrails
 
-### 📊 Data Analytics & Visualization
+### 📊 Data Analytics & Business Intelligence
+
 - SQL for Data Analysis
-- Power BI
+- Microsoft Power BI
+- Power Query
+- DAX
 - Data Cleaning and Transformation
 - Statistical Analysis
 - Dashboard Development
 
 ### 🚀 Development Tools & Frameworks
+
 - Git and GitHub
 - Visual Studio Code
 - Google Colab
@@ -68,20 +75,19 @@ A full-stack application integrating speech recognition, language detection, tra
 **Technologies:** Python, FastAPI, React, Vite, Tailwind CSS, Faster-Whisper, ONNX, Google Gemini, Edge TTS, TiDB Cloud.
 
 **Key Features:**
+
 - Speech recognition in English, Telugu, Hindi, Kannada, and Tamil.
 - Automatic spoken-language detection.
 - AI-powered multilingual translation.
-- Text-to-speech generation.
+- Text-to-Speech generation.
 - JWT-based user authentication.
 - User profile and settings management.
 - Speech activity history.
 - Cloud deployment.
 
-🔗 **Repository:** [AI Speech Intelligence System](https://github.com/prakash-kampasati/AI-Speech-Intelligence-System)
+🔗 [GitHub Repository](https://github.com/gayathrigollapalli613-ops/AI_Speech_Intelligence_System)
 
-🌐 **Live Application:** [View Live Application](https://ai-speech-intelligence-system-eta.vercel.app/)
-
-📖 **Documentation:** [Project Documentation](https://github.com/prakash-kampasati/AI-Speech-Intelligence-System/tree/main/docs)
+🌐 [Live Application](https://ai-speech-intelligence-system.vercel.app/)
 
 ### 2. WatchWeave – Movie Recommendation System
 
@@ -90,14 +96,15 @@ An interactive movie recommendation application designed to help users discover 
 **Technologies:** Python, Pandas, Machine Learning, Streamlit, TMDB API.
 
 **Key Features:**
+
 - Interactive movie recommendation interface.
 - Movie discovery functionality.
 - Movie information integration.
 - Streamlit-based application interface.
 
-🔗 **Repository:** [WatchWeave Movie Recommender](https://github.com/prakash-kampasati/watchweave-movie-recommender)
+🔗 [GitHub Repository](https://github.com/prakash-kampasati/WatchWeave)
 
-🌐 **Live Demo:** [View Live Application](https://watchweave-movie-recommender.streamlit.app/)
+🌐 [Live Demo](https://watchweave-movie-recommender.streamlit.app/)
 
 ### 3. Audio-to-Sign and Sign-to-Audio Conversational System
 
@@ -106,12 +113,42 @@ An academic project exploring accessible communication through audio-to-sign and
 **Technologies:** Python, Speech Recognition, NLP, OpenCV, MediaPipe, Text-to-Speech.
 
 **Key Features:**
+
 - Audio-to-text processing for sign representation.
 - Gesture recognition using computer vision.
 - Speech generation from recognized gestures.
 - Focus on accessibility and human-computer interaction.
 
-🔗 **Repository:** [Audio-Sign Language Translator](https://github.com/prakash-kampasati/Audio-Sign-Language-Translator)
+🔗 [GitHub Repository](https://github.com/prakash-kampasati/Audio-Sign-Language-Translator)
+
+### 4. Credit Card Customer & Transaction Analytics Dashboard
+
+**Interactive Business Intelligence Dashboard using Microsoft Power BI**
+
+An interactive Power BI project developed to analyze credit card transactions, customer demographics, revenue performance, and spending behavior. The project transforms raw datasets into meaningful business insights through two analytical dashboards.
+
+**Technologies:** Microsoft Power BI, Power Query, DAX, Data Modeling, Data Visualization, CSV.
+
+**Key Performance Indicators:**
+
+- Total Revenue: $10.79M
+- Total Transactions: 656K
+- Transaction Amount: $44.52M
+- Interest Earned: $7.84M
+- Total Customers: 10.1K
+- Average Customer Age: 46.3 Years
+
+**Key Features:**
+
+- Transaction and revenue performance analysis.
+- Customer demographic and income segmentation.
+- Spending pattern analysis across expenditure categories.
+- Card category and payment method comparisons.
+- Monthly and quarterly transaction analysis.
+- Customer occupation and education-based insights.
+- Interactive reports and KPI visualizations.
+
+🔗 [GitHub Repository – Power BI Dashboard](https://github.com/prakash-kampasati/Credit-Card-Customer-Transaction-Dashboard)
 
 ---
 
@@ -131,18 +168,19 @@ An academic project exploring accessible communication through audio-to-sign and
 
 **Bachelor of Technology (B.Tech)**
 
-Computer Science and Engineering  
+Computer Science and Engineering
 Specialization: Artificial Intelligence and Machine Learning
 
-**CGPA:** 8.0 / 10
+**CGPA: 8.0 / 10**
 
 ---
 
 ## 🎯 Career Objective
 
-Seeking entry-level opportunities where I can apply my knowledge of Artificial Intelligence, Machine Learning, Generative AI, Python, and Data Analytics.
+Seeking entry-level opportunities where I can apply my knowledge of Artificial Intelligence, Machine Learning, Generative AI, Python, and Data Analytics to develop practical solutions and contribute to innovative projects.
 
 **Interested Roles:**
+
 - AI/ML Engineer
 - Junior AI Engineer
 - Generative AI Developer
@@ -150,20 +188,20 @@ Seeking entry-level opportunities where I can apply my knowledge of Artificial I
 - Data Analyst
 - Python Developer
 
-I look forward to contributing to meaningful projects, collaborating with technical teams, and growing through practical industry experience.
+I look forward to contributing to meaningful projects, collaborating with technical teams, and continuously growing through practical industry experience.
 
 ---
 
 ## 🤝 Connect With Me
 
-💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/prakashkampasati/)
+💼 [LinkedIn](https://www.linkedin.com/in/prakashkampasati/)
 
-💻 **GitHub:** [Explore my repositories](https://github.com/prakash-kampasati)
+💻 [GitHub](https://github.com/prakash-kampasati)
 
-📧 **Email:** [Contact me](mailto:prakashkampasati@gmail.com)
+📧 [Email](mailto\:prakashkampasati@gmail.com)
 
 ---
 
-⭐ **Thanks for visiting my profile!**
+⭐ Thanks for visiting my profile!
 
-*Building knowledge • Developing projects • Growing through technology*
+**Building Knowledge • Developing Projects • Exploring AI • Growing Through Technology**
