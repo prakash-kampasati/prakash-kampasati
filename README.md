@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="profile-banner.png" width="100%" alt="Prakash Kampasati - AI/ML Developer Banner"/>
+</div>
 # Hi, I'm Prakash Kampasati 👋
 
 ### AI/ML Graduate | Aspiring AI Engineer | Generative AI & Data Analytics Enthusiast
